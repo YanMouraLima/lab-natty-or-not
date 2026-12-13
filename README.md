@@ -13,5 +13,6 @@ Professora ensinando as diferenças entre Machine Learning, Deep Learning e IA.
 Devem ser utilizadas analogias com o mundo real e ter tom amigável.
 
 ## 🚀 Resultados
-LINK:
+Arquivo na pasta exemplos:
+PROFESSORA_IA_ML_DL.mp4
 
