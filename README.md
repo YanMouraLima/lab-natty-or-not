@@ -23,13 +23,14 @@ Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisicu
 # Título do Projeto Extremamente Aesthetic ;)
 
 ## 📒 Descrição
-Breve descrição do seu projeto
+Aeromoço ensina como preparar uma Paella, enquanto o avião está caindo.
 
 ## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+Foi utilizado o Gemini da empreasa Google.
 
 ## 🧐 Processo de Criação
-Descreva como você criou o conteúdo
+Escrevi o seguinte prompt:
+Aeromoço ensina como preparar uma Paella, enquanto o avião está caindo.
 
 ## 🚀 Resultados
 Apresente os resultados do seu projeto
