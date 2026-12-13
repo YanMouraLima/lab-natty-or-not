@@ -15,6 +15,3 @@ Devem ser utilizadas analogias com o mundo real e ter tom amigável.
 ## 🚀 Resultados
 LINK:
 
-
-## 💭 Reflexão (Opcional)
-Comente sobre o desafio de criar algo 'natty' com IA.
