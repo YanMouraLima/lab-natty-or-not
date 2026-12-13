@@ -1,4 +1,4 @@
-# Título do Projeto Extremamente Aesthetic ;)
+# Vídeo sobre diferenças entre Machine Learning, Deep Learning e IA.
 
 ## 📒 Descrição
 Professora ensinando as diferenças entre Machine Learning, Deep Learning e IA.
