@@ -1,7 +1,7 @@
 # Título do Projeto Extremamente Aesthetic ;)
 
 ## 📒 Descrição
-Aeromoço ensina como preparar uma Paella, enquanto o avião está caindo.
+Professora ensinando as diferenças entre Machine Learning, Deep Learning e IA.
 
 ## 🤖 Tecnologias Utilizadas
 Gemini para a criação de imagem como referência.
