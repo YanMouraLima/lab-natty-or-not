@@ -4,7 +4,7 @@
 Professora ensinando as diferenças entre Machine Learning, Deep Learning e IA.
 
 ## 🤖 Tecnologias Utilizadas
-Gemini para a criação de imagem como referência.
+Gemini para a criação de imagem como referência.  
 DreamAI para a criação do vídeo.
 
 ## 🧐 Processo de Criação
